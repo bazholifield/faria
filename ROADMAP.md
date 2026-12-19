@@ -194,6 +194,9 @@ localhost console (ADR-027) for working *on* the tutor rather than talking to it
   audition, STT override. Needs the scattered language identity (`_LANG_NAMES`,
   `piper_voices`, the client's `<select>`) consolidated into one registry.
 
+- **A gruff persona** *(idea, Dec 18, 2026; first draft and workbench built the same day)*: every version so far has been too eager to please. A preset beside `mentor.md` that is gruff, teases and messes with the learner, is hard to win over, and praises rarely, so the praise feels earned. Drafted as `tutor/prompt_text/personas/gruff.md`, for the author to tune.
+- **The persona workbench** *(built Dec 18, 2026)*: the Helm's Workbench tab talks to Faria in text with the real session prompt (`tutor/workbench.py`), rates each reply too soft, just right or too harsh, has Claude Opus 5.5 revise the persona from the ratings, and compares the saved persona and a draft blind on one message. It counts praise words per reply, keeps ratings and blind picks in `workbench/ratings.jsonl`, and stops at $1 a day. Toward the second "Done when" below, in text rather than over recorded turns.
+
 **Done when:**
 - I can tell, from data rather than memory, whether a persona edit improved anything.
 - Two prompt variants can be compared over the same recorded turns without doing two live

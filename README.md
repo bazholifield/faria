@@ -12,7 +12,7 @@ issue or the README editor, and paste the link it gives you on its own line. -->
 
 As an English teacher, I believe what most learners are missing is someone patient to talk to who knows their
 level and notices their mistakes without turning each one into an intensive lesson. FARIA is designed to be
-conversation partner. The name from Abbé Faria, the prisoner in *The Count of Monte Cristo* who
+that conversation partner. The name comes from Abbé Faria, the prisoner in *The Count of Monte Cristo* who
 teaches Edmond Dantès languages and history in prison.
 
 ## What it does

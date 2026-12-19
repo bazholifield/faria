@@ -17,6 +17,7 @@ from faria.domain.models import TokenUsage
 #: USD per 1M tokens: model id -> (input, output).
 PRICES: dict[str, tuple[float, float]] = {
     "claude-fable-5": (10.00, 50.00),
+    "claude-opus-5-5": (4.00, 20.00),  # the persona workbench's revisions (tutor/workbench.py)
     "claude-opus-5": (5.00, 25.00),
     "claude-opus-4-8": (5.00, 25.00),
     "claude-opus-4-7": (5.00, 25.00),
